@@ -7,3 +7,6 @@
 [submodule "Mapucoin"]
 	path = Mapucoin
 	url = https://github.com/Salvazion-Inc/mapucoin.git
+[submodule "Zallud"]
+	path = Zallud
+	url = https://github.com/SalvazionApp/zallud.git

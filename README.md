@@ -1,6 +1,6 @@
 # Salvazion Inc.
 
-Repositorio de la empresa: https://github.com/Salvazion-Inc/Salvazion-Inc. El canon es la fuente de verdad del propósito y de los límites de cada producto. Los tres proyectos siguen en sus propios repositorios y despliegan desde ahí.
+Repositorio de la empresa: https://github.com/Salvazion-Inc/Salvazion-Inc. El canon es la fuente de verdad del propósito y de los límites de cada producto. Cada proyecto sigue en su propio repositorio y despliega desde ahí.
 
 Abre este CLI en esta carpeta.
 
@@ -9,6 +9,7 @@ Abre este CLI en esta carpeta.
 | [Salvazion](Salvazion/) | [Salvazion-Inc/salvazion](https://github.com/Salvazion-Inc/salvazion) | Plataforma Salvation, Health y Freedom |
 | [Kaenz](Kaenz/) | [Salvazion-Inc/kaenz](https://github.com/Salvazion-Inc/kaenz) | Viajes en yate |
 | [Mapucoin](Mapucoin/) | [Salvazion-Inc/mapucoin](https://github.com/Salvazion-Inc/mapucoin) | Viajes en Chile |
+| [Zallud](Zallud/) | [SalvazionApp/zallud](https://github.com/SalvazionApp/zallud) | Acompañante de voz en [www.zallud.com](https://www.zallud.com) |
 
 ## Canon
 
@@ -16,6 +17,11 @@ Abre este CLI en esta carpeta.
 - [Salvazion](canon/salvazion.md)
 - [Kaenz](canon/kaenz.md)
 - [Mapucoin](canon/mapucoin.md)
+- [Zallud](canon/zallud.md)
+
+## Singularidad organizacional
+
+El sistema operativo de la empresa está en [os/](os/). El MTP vigente es la [v1.1.0](os/mtp-v1.1.0.md), firmada el 11 de octubre de 2026. La aplicación ExO 3.0 del 13 de octubre está en [os/singularity.md](os/singularity.md). El propósito oficial sigue en el canon y se copia tal cual.
 
 ## Tablero
 
